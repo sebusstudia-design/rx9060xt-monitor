@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:53:41+01:00",
+  "updatedAt": "2026-12-02T04:52:16+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -10,15 +10,6 @@
       "merchant": "RTV Euro AGD",
       "price": 2799.0,
       "url": "https://tagdip.pl/p/25/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6",
-      "inStock": true
-    },
-    {
-      "id": "asus-dual-radeon-rx-9060-xt-16gb-gddr6",
-      "brand": "Asus",
-      "name": "Asus Dual Radeon RX 9060 XT 16GB GDDR6",
-      "merchant": "Komputronik",
-      "price": 2899.0,
-      "url": "https://tagdip.pl/p/128/asus-dual-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
     {
@@ -53,7 +44,7 @@
       "brand": "XFX",
       "name": "XFX Swift Radeon RX 9060 XT OC White Triple Fan Gaming 16GB GDDR6",
       "merchant": "Morele",
-      "price": 3799.99,
+      "price": 3840.93,
       "url": "https://tagdip.pl/p/89/xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6",
       "inStock": true
     },
@@ -80,7 +71,7 @@
       "brand": "Gigabyte",
       "name": "Gigabyte Radeon RX 9060 XT Gaming 16GB GDDR6",
       "merchant": "Morele",
-      "price": 4505.74,
+      "price": 4485.19,
       "url": "https://tagdip.pl/p/3075/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6",
       "inStock": true
     }
