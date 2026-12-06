@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:02:16+01:00",
+  "updatedAt": "2026-12-06T17:05:01+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -25,7 +25,7 @@
       "id": "asus-dual-radeon-rx-9060-xt-white-16gb-gddr6-dual-rx9060xt-16g-white",
       "brand": "Asus",
       "name": "Asus Dual Radeon RX 9060 XT White 16GB GDDR6 (DUAL-RX9060XT-16G-WHITE)",
-      "merchant": "RTV Euro AGD",
+      "merchant": "Media Expert",
       "price": 3199.0,
       "url": "https://tagdip.pl/p/148/asus-dual-radeon-rx-9060-xt-white-16gb-gddr6-dual-rx9060xt-16g-white",
       "inStock": true
@@ -37,15 +37,6 @@
       "merchant": "RTV Euro AGD",
       "price": 3199.0,
       "url": "https://tagdip.pl/p/11/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6",
-      "inStock": true
-    },
-    {
-      "id": "sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
-      "brand": "Sapphire",
-      "name": "Sapphire Pure Radeon RX 9060 XT 16GB GDDR6",
-      "merchant": "RTV Euro AGD",
-      "price": 3199.0,
-      "url": "https://tagdip.pl/p/97/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
     {
