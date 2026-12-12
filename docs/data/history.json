@@ -669,6 +669,29 @@
         "xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6": 4070.99,
         "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6": 4484.51
       }
+    },
+    {
+      "date": "2026-12-12",
+      "checkedAt": "2026-12-12T01:04:31+01:00",
+      "minPrice": 3099.0,
+      "count": 15,
+      "prices": {
+        "gigabyte-radeon-rx-9060-xt-gaming-ice-16gb-oc": 3099.0,
+        "asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6": 3175.0,
+        "asus-dual-radeon-rx-9060-xt-white-16gb-gddr6-dual-rx9060xt-16g-white": 3199.0,
+        "sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6": 3199.0,
+        "xfx-swift-radeon-rx-9060-xt-oc-triple-fan-gaming-16gb-gddr6": 3199.0,
+        "xfx-swift-radeon-rx-9060-xt-oc-gaming-16gb-gddr6": 3379.9,
+        "gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6": 3399.0,
+        "asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-rx9060xt-cl-16go": 3449.0,
+        "powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6": 3499.0,
+        "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6": 3522.93,
+        "sapphire-nitro-radeon-rx-9060-xt-16gb-gddr6": 3737.26,
+        "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6": 3864.0,
+        "xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6": 3899.0,
+        "xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6": 4145.52,
+        "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6": 4616.82
+      }
     }
   ]
 }
