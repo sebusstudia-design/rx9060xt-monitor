@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T01:04:31+01:00",
+  "updatedAt": "2026-12-12T23:52:27+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -49,6 +49,15 @@
       "inStock": true
     },
     {
+      "id": "asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6",
+      "brand": "Asus",
+      "name": "Asus Prime Radeon RX 9060 XT OC 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 3291.0,
+      "url": "https://tagdip.pl/p/34/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6",
+      "inStock": true
+    },
+    {
       "id": "xfx-swift-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
       "brand": "XFX",
       "name": "XFX Swift Radeon RX 9060 XT OC Gaming 16GB GDDR6",
@@ -94,20 +103,11 @@
       "inStock": true
     },
     {
-      "id": "sapphire-nitro-radeon-rx-9060-xt-16gb-gddr6",
-      "brand": "Sapphire",
-      "name": "Sapphire Nitro+ Radeon RX 9060 XT 16GB GDDR6",
-      "merchant": "Morele",
-      "price": 3737.26,
-      "url": "https://tagdip.pl/p/69/sapphire-nitro-radeon-rx-9060-xt-16gb-gddr6",
-      "inStock": true
-    },
-    {
       "id": "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
       "brand": "PowerColor",
       "name": "POWERCOLOR Hellhound Radeon RX 9060 XT 16GB GDDR6",
       "merchant": "Morele",
-      "price": 3864.0,
+      "price": 3814.0,
       "url": "https://tagdip.pl/p/3071/powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
@@ -118,15 +118,6 @@
       "merchant": "Media Markt",
       "price": 3899.0,
       "url": "https://tagdip.pl/p/116/xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
-      "inStock": true
-    },
-    {
-      "id": "xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6",
-      "brand": "XFX",
-      "name": "XFX Swift Radeon RX 9060 XT OC White Triple Fan Gaming 16GB GDDR6",
-      "merchant": "Morele",
-      "price": 4145.52,
-      "url": "https://tagdip.pl/p/89/xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6",
       "inStock": true
     },
     {
