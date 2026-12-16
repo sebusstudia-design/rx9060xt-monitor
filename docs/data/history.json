@@ -729,7 +729,7 @@
     },
     {
       "date": "2026-12-16",
-      "checkedAt": "2026-12-16T03:44:46+01:00",
+      "checkedAt": "2026-12-16T18:44:11+01:00",
       "minPrice": 3099.0,
       "count": 12,
       "prices": {
@@ -743,8 +743,8 @@
         "powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6": 3499.0,
         "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6": 3575.5,
         "xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6": 3899.0,
-        "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6": 4151.99,
-        "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6": 4597.48
+        "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6": 4152.99,
+        "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6": 4605.7
       }
     }
   ]
