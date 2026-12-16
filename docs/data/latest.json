@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:04:24+01:00",
+  "updatedAt": "2026-12-16T03:44:46+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -58,6 +58,24 @@
       "inStock": true
     },
     {
+      "id": "asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6",
+      "brand": "ASRock",
+      "name": "ASRock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6",
+      "merchant": "Media Expert",
+      "price": 3499.0,
+      "url": "https://tagdip.pl/p/124/asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6",
+      "brand": "PowerColor",
+      "name": "POWERCOLOR Reaper Radeon RX 9060 XT 16GB GDDR6",
+      "merchant": "Komputronik",
+      "price": 3499.0,
+      "url": "https://tagdip.pl/p/95/powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6",
+      "inStock": true
+    },
+    {
       "id": "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6",
       "brand": "Gigabyte",
       "name": "Gigabyte Radeon RX 9060 XT Gaming OC ICE 16GB GDDR6",
@@ -76,11 +94,20 @@
       "inStock": true
     },
     {
+      "id": "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
+      "brand": "PowerColor",
+      "name": "POWERCOLOR Hellhound Radeon RX 9060 XT 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 4151.99,
+      "url": "https://tagdip.pl/p/3071/powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
+      "inStock": true
+    },
+    {
       "id": "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6",
       "brand": "Gigabyte",
       "name": "Gigabyte Radeon RX 9060 XT Gaming 16GB GDDR6",
       "merchant": "Morele",
-      "price": 4600.08,
+      "price": 4597.48,
       "url": "https://tagdip.pl/p/3075/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6",
       "inStock": true
     }
