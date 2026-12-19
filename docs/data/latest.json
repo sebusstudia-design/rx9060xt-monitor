@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:33:23+01:00",
+  "updatedAt": "2026-12-19T13:54:29+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -61,18 +61,9 @@
       "id": "xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
       "brand": "XFX",
       "name": "XFX Mercury Radeon RX 9060 XT OC Gaming 16GB GDDR6",
-      "merchant": "Media Markt",
+      "merchant": "Morele",
       "price": 3899.0,
       "url": "https://tagdip.pl/p/116/xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
-      "inStock": true
-    },
-    {
-      "id": "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
-      "brand": "PowerColor",
-      "name": "POWERCOLOR Hellhound Radeon RX 9060 XT 16GB GDDR6",
-      "merchant": "Morele",
-      "price": 3945.0,
-      "url": "https://tagdip.pl/p/3071/powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
     {
@@ -80,17 +71,8 @@
       "brand": "Asus",
       "name": "Asus TUF Gaming Radeon RX 9060 XT OC 16GB GDDR6",
       "merchant": "Morele",
-      "price": 4075.77,
+      "price": 4336.99,
       "url": "https://tagdip.pl/p/3364/asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6",
-      "inStock": true
-    },
-    {
-      "id": "gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6",
-      "brand": "Gigabyte",
-      "name": "Gigabyte Radeon RX 9060 XT Gaming 16GB GDDR6",
-      "merchant": "Morele",
-      "price": 4588.36,
-      "url": "https://tagdip.pl/p/3075/gigabyte-radeon-rx-9060-xt-gaming-16gb-gddr6",
       "inStock": true
     }
   ]
