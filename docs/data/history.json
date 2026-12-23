@@ -849,6 +849,23 @@
         "xfx-mercury-radeon-rx-9060-xt-oc-gaming-white-16gb-gddr6": 4123.99,
         "asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6": 4325.99
       }
+    },
+    {
+      "date": "2026-12-23",
+      "checkedAt": "2026-12-23T15:35:23+01:00",
+      "minPrice": 3499.0,
+      "count": 9,
+      "prices": {
+        "powercolor-reaper-radeon-rx-9060-xt-16gb-gddr6": 3499.0,
+        "xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6": 3499.0,
+        "sapphire-pure-radeon-rx-9060-xt-16gb-gddr6": 3599.0,
+        "sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6": 3607.92,
+        "gigabyte-radeon-rx-9060-xt-gaming-oc-ice-16gb-gddr6": 3680.66,
+        "asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6": 3699.0,
+        "xfx-mercury-radeon-rx-9060-xt-oc-gaming-white-16gb-gddr6": 4123.99,
+        "powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6": 4150.99,
+        "asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6": 4343.99
+      }
     }
   ]
 }
