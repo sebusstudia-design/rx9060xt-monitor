@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-25T15:27:55+01:00",
+  "updatedAt": "2026-12-26T14:55:23+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
     {
-      "id": "sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
-      "brand": "Sapphire",
-      "name": "Sapphire Pure Radeon RX 9060 XT 16GB GDDR6",
-      "merchant": "Komputronik",
-      "price": 3599.0,
-      "url": "https://tagdip.pl/p/97/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
+      "id": "asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6",
+      "brand": "Asus",
+      "name": "Asus Prime Radeon RX 9060 XT OC 16GB GDDR6",
+      "merchant": "Media Expert",
+      "price": 3499.99,
+      "url": "https://tagdip.pl/p/34/asus-prime-radeon-rx-9060-xt-oc-16gb-gddr6",
       "inStock": true
     },
     {
@@ -31,6 +31,15 @@
       "inStock": true
     },
     {
+      "id": "asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-rx9060xt-cl-16go",
+      "brand": "ASRock",
+      "name": "ASRock Radeon RX 9060 XT Challenger OC 16GB GDDR6 (RX9060XT CL 16GO)",
+      "merchant": "Komputronik",
+      "price": 3699.0,
+      "url": "https://tagdip.pl/p/17/asrock-radeon-rx-9060-xt-challenger-oc-16gb-gddr6-rx9060xt-cl-16go",
+      "inStock": true
+    },
+    {
       "id": "sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6",
       "brand": "Sapphire",
       "name": "Sapphire Pulse Radeon RX 9060 XT 16GB GDDR6",
@@ -40,12 +49,39 @@
       "inStock": true
     },
     {
+      "id": "sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
+      "brand": "Sapphire",
+      "name": "Sapphire Pure Radeon RX 9060 XT 16GB GDDR6",
+      "merchant": "Media Expert",
+      "price": 3699.0,
+      "url": "https://tagdip.pl/p/97/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6",
+      "brand": "ASRock",
+      "name": "ASRock Radeon RX 9060 XT Steel Legend OC 16GB GDDR6",
+      "merchant": "Media Expert",
+      "price": 3799.99,
+      "url": "https://tagdip.pl/p/124/asrock-radeon-rx-9060-xt-steel-legend-oc-16gb-gddr6",
+      "inStock": true
+    },
+    {
       "id": "xfx-swift-radeon-rx-9060-xt-oc-triple-fan-gaming-16gb-gddr6",
       "brand": "XFX",
       "name": "XFX Swift Radeon RX 9060 XT OC Triple Fan Gaming 16GB GDDR6",
       "merchant": "Media Expert",
       "price": 3799.99,
       "url": "https://tagdip.pl/p/12/xfx-swift-radeon-rx-9060-xt-oc-triple-fan-gaming-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6",
+      "brand": "Gigabyte",
+      "name": "Gigabyte Radeon RX 9060 XT Gaming OC 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 3823.86,
+      "url": "https://tagdip.pl/p/11/gigabyte-radeon-rx-9060-xt-gaming-oc-16gb-gddr6",
       "inStock": true
     },
     {
@@ -76,12 +112,30 @@
       "inStock": true
     },
     {
+      "id": "xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6",
+      "brand": "XFX",
+      "name": "XFX Swift Radeon RX 9060 XT OC White Triple Fan Gaming 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 4208.47,
+      "url": "https://tagdip.pl/p/89/xfx-swift-radeon-rx-9060-xt-oc-white-triple-fan-gaming-16gb-gddr6",
+      "inStock": true
+    },
+    {
       "id": "asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6",
       "brand": "Asus",
       "name": "Asus TUF Gaming Radeon RX 9060 XT OC 16GB GDDR6",
       "merchant": "Morele",
       "price": 4327.99,
       "url": "https://tagdip.pl/p/3364/asus-tuf-gaming-radeon-rx-9060-xt-oc-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
+      "brand": "XFX",
+      "name": "XFX Mercury Radeon RX 9060 XT OC Gaming 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 4393.99,
+      "url": "https://tagdip.pl/p/116/xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
       "inStock": true
     }
   ]
