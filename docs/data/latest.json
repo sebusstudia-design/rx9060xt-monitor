@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:30:58+01:00",
+  "updatedAt": "2027-01-02T15:12:50+01:00",
   "source": "TagDip",
   "sourceUrl": "https://tagdip.pl/m/3/radeon-rx-9060-xt-16-gb",
   "items": [
@@ -10,6 +10,15 @@
       "merchant": "Morele",
       "price": 3477.42,
       "url": "https://tagdip.pl/p/128/asus-dual-radeon-rx-9060-xt-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "xfx-swift-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
+      "brand": "XFX",
+      "name": "XFX Swift Radeon RX 9060 XT OC Gaming 16GB GDDR6",
+      "merchant": "Morele",
+      "price": 3549.0,
+      "url": "https://tagdip.pl/p/74/xfx-swift-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
       "inStock": true
     },
     {
@@ -28,6 +37,15 @@
       "merchant": "Proline",
       "price": 3699.0,
       "url": "https://tagdip.pl/p/25/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6",
+      "inStock": true
+    },
+    {
+      "id": "sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
+      "brand": "Sapphire",
+      "name": "Sapphire Pure Radeon RX 9060 XT 16GB GDDR6",
+      "merchant": "Komputronik",
+      "price": 3699.0,
+      "url": "https://tagdip.pl/p/97/sapphire-pure-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
     {
@@ -80,7 +98,7 @@
       "brand": "PowerColor",
       "name": "POWERCOLOR Hellhound Radeon RX 9060 XT 16GB GDDR6",
       "merchant": "Morele",
-      "price": 4145.99,
+      "price": 4149.99,
       "url": "https://tagdip.pl/p/3071/powercolor-hellhound-radeon-rx-9060-xt-16gb-gddr6",
       "inStock": true
     },
@@ -89,7 +107,7 @@
       "brand": "XFX",
       "name": "XFX Mercury Radeon RX 9060 XT OC Gaming 16GB GDDR6",
       "merchant": "Morele",
-      "price": 4252.99,
+      "price": 4256.99,
       "url": "https://tagdip.pl/p/116/xfx-mercury-radeon-rx-9060-xt-oc-gaming-16gb-gddr6",
       "inStock": true
     }
